@@ -1,0 +1,13 @@
+tests\SampleTest.class
+stepdefinitions\LoginSteps.class
+tests\LoginValidationTest.class
+runners\TestRunner.class
+stepdefinitions\UpdateContactSteps.class
+stepdefinitions\BillpaySteps.class
+stepdefinitions\AccountOverviewSteps.class
+tests\LoginTest.class
+stepdefinitions\LogoutSteps.class
+stepdefinitions\CommonSteps.class
+stepdefinitions\RegistrationSteps.class
+hooks\Hooks.class
+stepdefinitions\TransferFundsSteps.class

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <reportName>ParaBank Automation Report</reportName>
+        <documentTitle>Capstone Project - Selenium</documentTitle>
+        <theme>standard</theme>
+        <encoding>utf-8</encoding>
+        <timelineEnabled>true</timelineEnabled>
+    </configuration>
+</extentreports>
